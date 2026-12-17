@@ -1,4 +1,4 @@
-# E-Second Hand Marketplace Management System
+# VeriTrade: Second-Hand Electronics Marketplace
 
 A Django-based e-commerce platform designed for buying and selling second-hand electronic products with built-in product evaluation and delivery management.
 
