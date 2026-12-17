@@ -1,1 +1,11 @@
 .venv/
+# Python
+__pycache__/
+*.py[cod]
+
+# Local databases
+*.sqlite3
+*.db
+
+# Secrets
+.env
